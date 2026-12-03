@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Botticelli Plumbing &amp; Heating | Plumber in Danbury, CT</title>
+<meta name="description" content="Plumbing services for Danbury, CT since 1975. 24/7 emergency plumbing, water heaters, water testing and filtration, service plans. Call (203) 794-9297.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alike&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#092300;      /* their heading green-black */
+  --deep:#154d09;
+  --green:#247413;    /* their link / nav green */
+  --bright:#0b9541;
+  --paper:#f4f2ec;
+  --line:#dcd8cc;
+  --mute:#4d5a49;
+  --serif:"Alike",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3","Source Sans Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);font-size:18px;line-height:1.6;color:#1b241a;background:#fff}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+.topbar{background:var(--green);color:#fff;font-size:15px;font-weight:600;letter-spacing:.2px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:14px;padding-bottom:14px}
+.logo img{height:54px;width:auto}
+nav{display:flex;gap:30px;font-weight:600;font-size:16px}
+nav a{color:var(--green);padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;font-size:17px;padding:13px 24px;border-radius:3px;border:2px solid var(--green)}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.light:hover{background:var(--paper);border-color:var(--paper)}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.line:hover{background:rgba(255,255,255,.12)}
+
+.hero{position:relative;color:#fff;background:var(--deep) url("https://lirp.cdn-website.com/ae06e160/dms3rep/multi/opt/banner05-1920x1280-1920w.jpg") center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,35,0,.9) 0%,rgba(9,35,0,.72) 55%,rgba(9,35,0,.45) 100%)}
+.hero .wrap{position:relative;padding-top:92px;padding-bottom:96px}
+.kicker{font-family:var(--serif);font-style:italic;font-size:21px;color:#bfe3b3;margin-bottom:10px}
+h1{font-family:var(--serif);font-weight:400;font-size:54px;line-height:1.1;max-width:680px;margin-bottom:20px}
+.hero p{font-size:20px;max-width:560px;color:#e6efe2;margin-bottom:30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+
+.proof{background:var(--paper);border-bottom:1px solid var(--line)}
+.proof .wrap{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px;font-size:16px;color:var(--mute)}
+.proof b{color:var(--ink);font-weight:700}
+
+section{padding:76px 0}
+h2{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.2;color:var(--ink);margin-bottom:18px}
+.rule{width:64px;height:3px;background:var(--green);margin:0 0 26px}
+
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.about p{margin-bottom:16px;color:#2b3629}
+.photo{aspect-ratio:4/3;background:var(--deep) url("https://lirp.cdn-website.com/ae06e160/dms3rep/multi/opt/callout02White-1024x680-1920w.jpg") center/cover;border-radius:3px}
+
+.services{background:var(--paper)}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.svc{padding:22px 0;border-top:1px solid var(--line)}
+.svc h3{font-family:var(--serif);font-weight:400;font-size:23px;color:var(--ink);margin-bottom:4px}
+.svc p{color:var(--mute);font-size:17px}
+
+.guarantee{background:var(--deep);color:#fff;padding:54px 0;text-align:center}
+.guarantee p{font-family:var(--serif);font-size:30px;line-height:1.3;max-width:820px;margin:0 auto}
+
+.plan{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;border:2px solid var(--green);border-radius:3px;padding:32px 36px}
+.plan h2{font-size:28px;margin:0;max-width:640px}
+
+.rev-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px}
+.rev{border-top:3px solid var(--green);padding-top:18px}
+.rev .st{color:#c28a00;letter-spacing:3px;font-size:17px;margin-bottom:8px}
+.rev p{font-size:17px;color:#222d20;margin-bottom:10px}
+.rev span{font-weight:700;color:var(--ink);font-size:16px}
+.rating{display:flex;align-items:baseline;gap:12px;margin-bottom:30px;color:var(--mute)}
+.rating b{font-family:var(--serif);font-weight:400;font-size:46px;color:var(--ink);line-height:1}
+
+.contact{background:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+form{display:grid;gap:12px}
+input,select,textarea{font:inherit;font-size:17px;padding:13px 14px;border:1px solid #bdb9ab;border-radius:3px;background:#fff;width:100%}
+textarea{min-height:120px;resize:vertical}
+.info dt{font-weight:700;color:var(--ink);font-size:15px;text-transform:uppercase;letter-spacing:.8px;margin-top:18px}
+.info dd{font-size:19px}
+.info a{color:var(--green);font-weight:600}
+
+footer{background:var(--ink);color:#b8c7b2;font-size:15px;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.sticky{display:none}
+
+@media(max-width:860px){
+  body{font-size:17px;padding-bottom:56px}
+  nav{display:none}
+  h1{font-size:38px}
+  .hero .wrap{padding-top:56px;padding-bottom:60px}
+  .about,.contact .wrap,.svc-grid,.rev-grid{grid-template-columns:1fr}
+  .about{gap:30px}
+  section{padding:54px 0}
+  .guarantee p{font-size:24px}
+  .plan{padding:26px 22px}
+  .logo img{height:44px}
+  header .btn{display:none}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--green);color:#fff;text-align:center;font-weight:700;font-size:18px;padding:15px;z-index:9}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>24/7 EMERGENCY SERVICE: (203) 794-9297</span>
+  <span>License: 0281012-P1</span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#top"><img src="https://irp.cdn-website.com/ae06e160/dms3rep/multi/opt/logo-354w.png" alt="Botticelli Plumbing &amp; Heating"></a>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:2037949297">(203) 794-9297</a>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+  <div class="kicker">A flush beats a full house.</div>
+  <h1>Plumbing services for Danbury, CT</h1>
+  <p>For over 40 years, Botticelli Plumbing has served homeowners, contractors, builders and commercial clients across Fairfield County. Standing behind our work since 1975.</p>
+  <div class="cta">
+    <a class="btn light" href="tel:2037949297">Call (203) 794-9297</a>
+    <a class="btn line" href="#contact">Request service</a>
+  </div>
+</div></div>
+
+<div class="proof"><div class="wrap">
+  <span><b>4.8</b> on HomeAdvisor, 42 verified ratings</span>
+  <span><b>Screened &amp; Approved</b> HomeAdvisor Pro</span>
+  <span><b>BBB</b> accredited business</span>
+  <span><b>13</b> reviews on Thumbtack</span>
+</div></div>
+
+<section id="about"><div class="wrap about">
+  <div>
+    <h2>Quality workmanship, guaranteed</h2>
+    <div class="rule"></div>
+    <p>We handle everything from traditional residential and commercial plumbing installation and repair to beginning-to-end plumbing contracting. Our crew has performed plumbing engineering, design and rough-ins, and we offer cost-effective, budget-saving designs, products and services.</p>
+    <p>No job is too big or too small. Call on us for repairs, replacements, maintenance and new home projects, including new construction and commercial facilities.</p>
+    <a class="btn" href="tel:2037949297">Call for emergency service today</a>
+  </div>
+  <div class="photo" role="img" aria-label="Plumbing wrench and fixtures"></div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <h2>What we do</h2>
+  <div class="rule"></div>
+  <div class="svc-grid">
+    <div class="svc"><h3>Plumbing installation and repair</h3><p>Residential and commercial. Repairs, replacements, maintenance and new construction.</p></div>
+    <div class="svc"><h3>Emergency plumbing</h3><p>Our emergency plumber handles unforeseen plumbing problems, day or night.</p></div>
+    <div class="svc"><h3>Water heaters</h3><p>We install, repair and replace water heaters.</p></div>
+    <div class="svc"><h3>Drain cleaning</h3><p>From slow drains to full clogs.</p></div>
+    <div class="svc"><h3>Water testing and filtration</h3><p>Clean water for drinking, cooking and bathing. Our filters use granular activated carbon to remove certain chemicals.</p></div>
+    <div class="svc"><h3>Water pumps</h3><p>Water pump and water treatment system installation for homes and businesses.</p></div>
+  </div>
+</div></section>
+
+<div class="guarantee"><div class="wrap">
+  <p>If you are not completely satisfied with our plumbing or service repair, we will do the job again to your satisfaction for free.</p>
+</div></div>
+
+<section><div class="wrap">
+  <div class="plan">
+    <h2>Ask us how to save 15% off your residential plumbing service work.</h2>
+    <a class="btn" href="#contact">Ask about service plans</a>
+  </div>
+</div></section>
+
+<section id="reviews" style="padding-top:20px"><div class="wrap">
+  <h2>What our customers say</h2>
+  <div class="rule"></div>
+  <div class="rating"><b>4.8</b><span>overall on HomeAdvisor, from 42 verified ratings</span></div>
+  <div class="rev-grid">
+    <div class="rev"><div class="st">★★★★★</div><p>Hands down, Botticelli Plumbing is the best plumbing company in Fairfield County. We had a water heater go down, called Botticelli Plumbing and our old water heater was replaced with a brand new one the day we called. Fast response time! Great service! Highly recommend!</p><span>Don Morrow</span></div>
+    <div class="rev"><div class="st">★★★★★</div><p>If you are searching for a really good plumber in the Danbury area, look no further. Botticelli Plumbing is the real deal. We have called on them countless times, and they always provide top-notch service.</p><span>Daniel Ives</span></div>
+    <div class="rev"><div class="st">★★★★★</div><p>Our tech explained everything as he was making the repairs to our pipes. Quality work.</p><span>Molly Norman</span></div>
+    <div class="rev"><div class="st">★★★★★</div><p>Bruce and his staff are great. I am always satisfied with the service that they provide and they always get the job done.</p><span>James Moreno</span></div>
+    <div class="rev"><div class="st">★★★★★</div><p>Very professional job, quick and clean. I highly recommend them!</p><span>Timothy Mumford</span></div>
+    <div class="rev"><div class="st">★★★★★</div><p>Everything from the initial phone call to the service appointment really ensured that i was being taken care of.</p><span>Kristen Rough</span></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Request service</h2>
+    <div class="rule"></div>
+    <p style="margin-bottom:20px;color:var(--mute)">Tell us what is going on and we will get back to you. For an emergency, please call.</p>
+    <form onsubmit="event.preventDefault();this.innerHTML='<p><b>This is a design preview. The form is not connected yet.</b></p>'">
+      <input placeholder="Your name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <select><option>What do you need?</option><option>Emergency plumbing</option><option>Water heater</option><option>Drain cleaning</option><option>Water testing or filtration</option><option>Service plan</option><option>Something else</option></select>
+      <textarea placeholder="Briefly describe the problem"></textarea>
+      <button class="btn" type="submit">Send request</button>
+    </form>
+  </div>
+  <dl class="info">
+    <h2>Botticelli Plumbing</h2>
+    <div class="rule"></div>
+    <dt>Phone, 24/7</dt><dd><a href="tel:2037949297">(203) 794-9297</a></dd>
+    <dt>Address</dt><dd>48 Padanaram Road<br>Danbury, CT 06811</dd>
+    <dt>Email</dt><dd><a href="mailto:custserv@botticelliplumbing.com">custserv@botticelliplumbing.com</a></dd>
+    <dt>License</dt><dd>0281012-P1</dd>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© Botticelli Plumbing &amp; Heating, Danbury, CT</span>
+  <span>Unofficial redesign concept. Not the live website.</span>
+</div></footer>
+<a class="sticky" href="tel:2037949297">Tap to call (203) 794-9297</a>
+</body>
+</html>
