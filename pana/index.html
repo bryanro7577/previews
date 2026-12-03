@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pana Roofing | Slate, Cedar, Tile and Copper Roofing in Danbury, CT</title>
+<meta name="description" content="Fine roofing and siding since 1970. Slate, cedar, tile, copper and asphalt roofing for distinctive homes in Fairfield and Litchfield Counties, CT. Call (203) 797-1937.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quattrocento:wght@400;700&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#232324;      /* their header charcoal */
+  --char:#2a2a2a;
+  --copper:#c2743b;   /* their heading copper */
+  --deep:#704831;
+  --gold:#ff9a22;
+  --paper:#f4f0ea;
+  --line:#ddd5c9;
+  --mute:#5b564f;
+  --serif:"Quattrocento",Georgia,"Times New Roman",serif;
+  --sans:"Raleway",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);font-size:17px;line-height:1.7;color:#2a2622;background:#fff}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+.topbar{background:var(--ink);color:#d8d2c8;font-size:14px;font-weight:600;letter-spacing:.6px;text-transform:uppercase}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.topbar b{color:var(--gold)}
+
+header{background:var(--ink);border-top:1px solid #3a3a3b;border-bottom:3px solid var(--copper)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:14px;padding-bottom:14px}
+.logo img{height:64px;width:auto}
+nav{display:flex;gap:30px;font-weight:600;font-size:14px;letter-spacing:1.4px;text-transform:uppercase}
+nav a{color:#cfc8bd;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{color:#fff;border-color:var(--copper)}
+.btn{display:inline-block;background:var(--copper);color:#fff;font-weight:700;font-size:16px;padding:13px 26px;border-radius:2px;border:2px solid var(--copper);letter-spacing:.3px}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.light:hover{background:var(--paper);border-color:var(--paper)}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.line:hover{background:rgba(255,255,255,.12)}
+
+.hero{position:relative;color:#fff;background:var(--ink) url("https://www.panainc.net/uploads/1/1/3/9/113953079/slatehouse-front-pat_1_orig.jpg") center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,22,20,.92) 0%,rgba(25,22,20,.74) 55%,rgba(25,22,20,.42) 100%)}
+.hero .wrap{position:relative;padding-top:96px;padding-bottom:100px}
+.kicker{font-family:var(--serif);font-style:italic;font-size:21px;color:#e9b284;margin-bottom:10px}
+h1{font-family:var(--serif);font-weight:400;font-size:54px;line-height:1.1;max-width:700px;margin-bottom:20px}
+.hero p{font-size:19px;max-width:580px;color:#e8e2d9;margin-bottom:30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+
+.proof{background:var(--paper);border-bottom:1px solid var(--line)}
+.proof .wrap{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px;font-size:15px;color:var(--mute)}
+.proof b{color:var(--ink);font-weight:700}
+
+section{padding:76px 0}
+h2{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.2;color:var(--ink);margin-bottom:18px}
+.rule{width:64px;height:3px;background:var(--copper);margin:0 0 26px}
+
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.about p{margin-bottom:16px;color:#35302b}
+.photo{aspect-ratio:4/3;background:var(--ink) url("https://www.panainc.net/uploads/1/1/3/9/113953079/cedarhousewcopperfunnel_orig.jpg") center/cover;border-radius:2px}
+
+.pillars{background:var(--paper)}
+.pil-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px}
+.pil{border-top:3px solid var(--copper);padding-top:18px}
+.pil h3{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--ink);margin-bottom:6px}
+.pil p{color:var(--mute);font-size:16.5px}
+
+.mats-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line)}
+.mat{padding:26px 20px;border-left:1px solid var(--line)}
+.mat:first-child{border-left:0}
+.mat h3{font-family:var(--serif);font-weight:400;font-size:23px;color:var(--ink);margin-bottom:6px}
+.mat p{color:var(--mute);font-size:15.5px;line-height:1.55}
+
+.gallery{background:var(--ink);color:#fff}
+.gallery h2{color:#fff}
+.g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.g-item{position:relative;aspect-ratio:4/3;background:#3a3a3b center/cover no-repeat;border-radius:2px;overflow:hidden}
+.g-item span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 11px;font-size:14px;line-height:1.4;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+
+.band{background:var(--deep);color:#fff;padding:54px 0;text-align:center}
+.band p{font-family:var(--serif);font-size:30px;line-height:1.3;max-width:840px;margin:0 auto}
+
+.area{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;border:2px solid var(--copper);border-radius:2px;padding:32px 36px}
+.area h2{font-size:28px;margin:0 0 6px;max-width:640px}
+.area p{color:var(--mute);max-width:640px}
+
+.contact{background:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+form{display:grid;gap:12px}
+input,select,textarea{font:inherit;font-size:16.5px;padding:13px 14px;border:1px solid #c9bfb0;border-radius:2px;background:#fff;width:100%}
+textarea{min-height:120px;resize:vertical}
+.info dt{font-weight:700;color:var(--copper);font-size:13px;text-transform:uppercase;letter-spacing:1.2px;margin-top:18px}
+.info dd{font-size:19px}
+.info a{color:var(--deep);font-weight:700}
+
+footer{background:var(--ink);color:#a9a299;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.sticky{display:none}
+
+@media(max-width:900px){
+  body{font-size:16.5px;padding-bottom:56px}
+  nav{display:none}
+  h1{font-size:38px}
+  .hero .wrap{padding-top:56px;padding-bottom:60px}
+  .about,.contact .wrap,.pil-grid,.g-grid{grid-template-columns:1fr}
+  .mats-grid{grid-template-columns:1fr 1fr}
+  .mat{border-left:0;border-top:1px solid var(--line)}
+  .about{gap:30px}
+  section{padding:54px 0}
+  .band p{font-size:24px}
+  .area{padding:26px 22px}
+  .logo img{height:50px}
+  header .btn{display:none}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--copper);color:#fff;text-align:center;font-weight:700;font-size:18px;padding:15px;z-index:9}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Fine roofing &amp; siding since 1970</span>
+  <span>Serving Fairfield &amp; Litchfield Counties, CT <b>|</b> <a href="tel:2037971937">(203) 797-1937</a></span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#top"><img src="https://www.panainc.net/uploads/1/1/3/9/113953079/panalogo-5in.jpg" alt="Pana Roofing"></a>
+  <nav><a href="#materials">Materials</a><a href="#about">About</a><a href="#gallery">Projects</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:2037971937">(203) 797-1937</a>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+  <div class="kicker">Old-world craftsmanship. Modern design.</div>
+  <h1>Fine craftsmanship for distinctive homes</h1>
+  <p>Slate, cedar, tile, copper and asphalt roofing, installed by master craftsmen. Serving Fairfield and Litchfield Counties in Connecticut, and Westchester, Putnam and Dutchess Counties in New York.</p>
+  <div class="cta">
+    <a class="btn" href="#contact">Request a consultation</a>
+    <a class="btn line" href="#gallery">See our projects</a>
+  </div>
+</div></div>
+
+<div class="proof"><div class="wrap">
+  <span><b>1970</b> family owned and operated</span>
+  <span><b>30 to 40</b> master craftsmen on staff</span>
+  <span><b>NRCA</b> member</span>
+  <span><b>CBIA</b> member</span>
+  <span><b>ABC</b> member</span>
+</div></div>
+
+<section id="about"><div class="wrap about">
+  <div>
+    <h2>Roofs built to be looked at, and built to last</h2>
+    <div class="rule"></div>
+    <p>Pana began in 1970 installing slate, cedar and tile roofing, along with custom copper work and asphalt. Our company is known for fusing the best of old-world craftsmanship with the sophisticated design sensibility of today's architecture.</p>
+    <p>For architects and contractors, we bring design knowledge and clear communication. For homeowners, we walk you through every step, from the first phone call and site visit to the day the job is finished.</p>
+    <a class="btn" href="#contact">Talk to our team</a>
+  </div>
+  <div class="photo" role="img" aria-label="Red cedar roof with a flat-seam copper funnel between twin dormers"></div>
+</div></section>
+
+<section class="pillars"><div class="wrap">
+  <h2>The three pillars behind every roof</h2>
+  <div class="rule"></div>
+  <div class="pil-grid">
+    <div class="pil"><h3>A savvy management team</h3><p>We guide you through material selection, timing and coordinating the construction process, so every step stays simple and informed.</p></div>
+    <div class="pil"><h3>Master craftsmen</h3><p>Our crews are trained in a master-to-apprentice tradition, and bring precision, trustworthiness and reliability to every installation.</p></div>
+    <div class="pil"><h3>Family values</h3><p>We build our work around shelter and family. Our founder started in the trade decades ago, and his children now hold key positions in the company.</p></div>
+  </div>
+</div></section>
+
+<section id="materials"><div class="wrap">
+  <h2>Materials we install</h2>
+  <div class="rule"></div>
+  <div class="mats-grid">
+    <div class="mat"><h3>Slate</h3><p>Available in many textures, shapes, thicknesses and colors.</p></div>
+    <div class="mat"><h3>Cedar</h3><p>A variety of textures, shapes, thicknesses and colors, for roofing and siding.</p></div>
+    <div class="mat"><h3>Tile</h3><p>A variety of colors, textures and patterns for different effects.</p></div>
+    <div class="mat"><h3>Copper</h3><p>Gutters and leader pipes, in natural copper or coated with lead or zinc.</p></div>
+    <div class="mat"><h3>Asphalt</h3><p>Many textures, shapes, patterns and colors.</p></div>
+  </div>
+</div></section>
+
+<section class="gallery" id="gallery"><div class="wrap">
+  <h2>Recent projects</h2>
+  <div class="rule"></div>
+  <div class="g-grid">
+    <div class="g-item" role="img" aria-label="Multi-colored slate roof" style="background-image:url('https://www.panainc.net/uploads/1/1/3/9/113953079/slatehouse-front-pat_1_orig.jpg')"><span>Multi-colored slate roof</span></div>
+    <div class="g-item" role="img" aria-label="Red cedar roof with copper funnel" style="background-image:url('https://www.panainc.net/uploads/1/1/3/9/113953079/cedarhousewcopperfunnel_orig.jpg')"><span>Red cedar Perfection roof with a flat-seam copper funnel between twin dormers</span></div>
+    <div class="g-item" role="img" aria-label="Slate roof with convex dormer" style="background-image:url('https://www.panainc.net/uploads/1/1/3/9/113953079/slatefandormerroof_orig.jpg')"><span>Rough textured slate roof with convex dormer</span></div>
+    <div class="g-item" role="img" aria-label="Cedar roof with wave patterning" style="background-image:url('https://www.panainc.net/uploads/1/1/3/9/113953079/perfectionshinglehouse_orig.jpg')"><span>Red cedar roof, installed with a wave pattern</span></div>
+    <div class="g-item" role="img" aria-label="Slate gazebo roof" style="background-image:url('https://www.panainc.net/uploads/1/1/3/9/113953079/slategazeboroof_orig.jpg')"><span>Gazebo roofed in multi-colored slate with diminutive coursing</span></div>
+    <div class="g-item" role="img" aria-label="Raised-seam steel roof" style="background-image:url('https://www.panainc.net/uploads/1/1/3/9/113953079/metal-roof_1_orig.jpg')"><span>Raised-seam, factory-painted steel roof</span></div>
+  </div>
+</div></section>
+
+<div class="band"><div class="wrap">
+  <p>Over the years we have consistently provided the highest caliber of both craftsmanship and customer service.</p>
+</div></div>
+
+<section><div class="wrap">
+  <div class="area">
+    <div>
+      <h2>Serving the proud owners of distinctive homes</h2>
+      <p>Fairfield and Litchfield Counties in Connecticut, plus Westchester, Putnam and Dutchess Counties in New York.</p>
+    </div>
+    <a class="btn" href="#contact">Start your project</a>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Request a consultation</h2>
+    <div class="rule"></div>
+    <p style="margin-bottom:20px;color:var(--mute)">Tell us about your home and the roof you have in mind. We will follow up to set up a site visit.</p>
+    <form onsubmit="event.preventDefault();this.innerHTML='<p><b>This is a design preview. The form is not connected yet.</b></p>'">
+      <input placeholder="Your name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <select><option>What are you planning?</option><option>Slate roof</option><option>Cedar roof</option><option>Tile roof</option><option>Copper work</option><option>Asphalt roof</option><option>Siding</option><option>Not sure yet</option></select>
+      <textarea placeholder="Tell us about the project"></textarea>
+      <button class="btn" type="submit">Send request</button>
+    </form>
+  </div>
+  <dl class="info">
+    <h2>Pana Inc.</h2>
+    <div class="rule"></div>
+    <dt>Phone</dt><dd><a href="tel:2037971937">(203) 797-1937</a></dd>
+    <dt>Address</dt><dd>24 Kenosia Avenue<br>Danbury, CT 06810</dd>
+    <dt>Fax</dt><dd>(203) 798-1543</dd>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© Pana Inc., Danbury, CT</span>
+  <span>Unofficial redesign concept. Not the live website.</span>
+</div></footer>
+<a class="sticky" href="tel:2037971937">Tap to call (203) 797-1937</a>
+</body>
+</html>
