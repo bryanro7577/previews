@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chimneys Plus | Chimney Service in Bethel, CT</title>
+<meta name="description" content="Chimney cleaning, repair, relining and rebuilding across Fairfield County. Over 25 years. Call (203) 744-3561.">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1d2140;      /* their text charcoal */
+  --navy:#1c2f9a;     /* their call button */
+  --blue:#d52b2b;     /* their link blue */
+  --deep:#121f6b;
+  --paper:#f2f3f8;
+  --line:#d8dbe8;
+  --mute:#555b66;
+  --sans:"Roboto","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);font-size:17px;line-height:1.65;color:#1d2140;background:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+.topbar{background:var(--navy);color:#fff;font-size:15px;font-weight:700;letter-spacing:.3px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:16px;padding-bottom:16px}
+.logo{font-size:32px;font-weight:300;color:var(--ink);letter-spacing:-.3px}
+.logo b{font-weight:900;color:var(--navy)}
+nav{display:flex;gap:28px;font-weight:700;font-size:14px;letter-spacing:.8px;text-transform:uppercase}
+nav a{color:var(--ink);padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--blue);border-color:var(--blue)}
+.btn{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:16px;padding:13px 26px;border-radius:3px;border:2px solid var(--navy)}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.light:hover{background:var(--paper);border-color:var(--paper)}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.line:hover{background:rgba(255,255,255,.12)}
+
+.hero{background:linear-gradient(110deg,#171a21 0%,#1f2a4d 60%,#121f6b 100%);color:#fff}
+.hero .wrap{padding-top:90px;padding-bottom:94px}
+.kicker{font-size:15px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#c5ccf0;margin-bottom:12px}
+h1{font-weight:900;font-size:56px;line-height:1.05;max-width:720px;margin-bottom:20px;letter-spacing:-.8px}
+.hero p{font-size:20px;max-width:600px;color:#e4e6f1;margin-bottom:30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+
+.proof{background:var(--paper);border-bottom:1px solid var(--line)}
+.proof .wrap{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px;font-size:15.5px;color:var(--mute)}
+.proof b{color:var(--ink);font-weight:700}
+
+section{padding:76px 0}
+h2{font-weight:900;font-size:36px;line-height:1.15;color:var(--ink);margin-bottom:16px;letter-spacing:-.4px}
+.rule{width:56px;height:4px;background:var(--blue);margin:0 0 26px}
+.lead{color:var(--mute);max-width:720px;margin-bottom:34px}
+
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.val{padding:22px 0;border-top:1px solid var(--line)}
+.val h3{font-size:21px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.val p{color:var(--mute);font-size:16.5px}
+
+.services{background:var(--paper)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.svc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);padding:28px 26px}
+.svc h3{font-size:24px;font-weight:700;color:var(--ink);margin-bottom:6px}
+.svc .tag{color:var(--mute);font-size:16px;margin-bottom:14px}
+.svc ul{list-style:none}
+.svc li{font-size:16px;padding:6px 0;border-top:1px solid #e6e8f2;color:#333a45}
+
+.creds{background:var(--ink);color:#fff;padding:54px 0}
+.creds .wrap{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.creds p{font-size:28px;font-weight:700;line-height:1.3;max-width:640px}
+.creds ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;font-size:16px;color:#cdd1e4}
+
+.area{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;border:2px solid var(--navy);border-radius:3px;padding:32px 36px}
+.area h2{font-size:28px;margin:0 0 6px;max-width:640px}
+.area p{color:var(--mute);max-width:640px}
+
+.contact{background:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+form{display:grid;gap:12px}
+input,select,textarea{font:inherit;font-size:16.5px;padding:13px 14px;border:1px solid #c8cde0;border-radius:3px;background:#fff;width:100%}
+textarea{min-height:120px;resize:vertical}
+.info dt{font-weight:700;color:var(--navy);font-size:13px;text-transform:uppercase;letter-spacing:1.2px;margin-top:18px}
+.info dd{font-size:19px}
+.info a{color:var(--blue);font-weight:700}
+
+footer{background:#10152e;color:#a2a8c4;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.sticky{display:none}
+
+@media(max-width:900px){
+  body{font-size:16.5px;padding-bottom:56px}
+  nav{display:none}
+  .logo{font-size:26px}
+  h1{font-size:38px}
+  .hero .wrap{padding-top:56px;padding-bottom:60px}
+  .vals,.svc-grid,.contact .wrap{grid-template-columns:1fr}
+  section{padding:54px 0}
+  .creds p{font-size:23px}
+  .area{padding:26px 22px}
+  header .btn{display:none}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--navy);color:#fff;text-align:center;font-weight:700;font-size:18px;padding:15px;z-index:9}
+}
+</style><style>.logoimg{height:58px;width:auto;display:block}.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.pg figure{background:#fff;border:1px solid var(--line)}.pg img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.pg figcaption{padding:10px 12px;font-weight:700;font-size:15px}@media(max-width:900px){.pg{grid-template-columns:repeat(2,1fr)}}</style><style>.pg{grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.pg{grid-template-columns:repeat(2,1fr)}}.pg img{aspect-ratio:4/3;object-fit:cover;width:100%;display:block}.pg figure{border:1px solid var(--line);background:#fff}</style>
+</head><body>
+<div class="topbar"><div class="wrap"><span>CALL: (203) 744-3561</span><span>Chimney service, Bethel, CT. Free quotes</span></div></div>
+<header><div class="wrap"><a href="#top"><img class="logoimg" src="https://chimneysplusct.com/wp-content/uploads/2013/03/rsz_chimneys-jpg_111.jpg" alt="Chimneys Plus Chimney Service"></a>
+<nav><a href="#services">Services</a><a href="#work">Our work</a><a href="#contact">Contact</a></nav><a class="btn" href="tel:2037443561">(203) 744-3561</a></div></header>
+<div class="hero" id="top"><div class="wrap"><div class="kicker">Over 25 years of experience</div>
+<h1>Qualified professionals for all your chimney needs</h1>
+<p>From basic cleaning and sweeping all the way up to full chimney rebuilding, serving Fairfield County and bordering towns in Litchfield and New Haven Counties.</p>
+<div class="cta"><a class="btn light" href="tel:2037443561">Call (203) 744-3561</a><a class="btn line" href="#contact">Get a free quote</a></div></div></div>
+<div class="proof"><div class="wrap"><span><b>25+ years</b> of experience</span><span><b>Cleaning</b> to full rebuilds</span><span><b>Homeowner safety</b> first</span><span><b>Free</b> quotes</span></div></div>
+<section id="services"><div class="wrap"><h2>Our chimney services</h2><div class="rule"></div>
+<p class="lead">The chimney is one of the most ignored parts of a home, and one of the most important. We focus on your safety and the safety of your home, with education and honest advice for the best outcome, however big or small the job.</p>
+<div class="vals"><div class="val"><h3>Chimney cleaning</h3></div><div class="val"><h3>Chimney sweeping</h3></div><div class="val"><h3>Chimney repair</h3></div><div class="val"><h3>Masonry repair</h3></div><div class="val"><h3>Chimney cap</h3></div><div class="val"><h3>Chimney relining</h3></div><div class="val"><h3>Chimney flashing</h3></div><div class="val"><h3>Chimney rebuild</h3></div></div></div></section>
+<section class="services" id="work"><div class="wrap"><h2>Our work</h2><div class="rule"></div><div class="pg"><figure><img src="https://chimneysplusct.com/wp-content/uploads/2013/03/RebuildFromAtticCrop.jpg" alt="Chimney rebuild" loading="lazy"><figcaption>Chimney rebuild</figcaption></figure><figure><img src="https://chimneysplusct.com/wp-content/uploads/2013/03/ChaseCrownCompletedFromGround.jpg" alt="Chase crown, completed" loading="lazy"><figcaption>Chase crown, completed</figcaption></figure><figure><img src="https://chimneysplusct.com/wp-content/uploads/2013/03/WhiteBrickFireplaceRefacingCrop.jpg" alt="Fireplace refacing" loading="lazy"><figcaption>Fireplace refacing</figcaption></figure><figure><img src="https://chimneysplusct.com/wp-content/uploads/2013/04/OutdoorFireplaceFinished1rsz1.jpg" alt="Outdoor fireplace" loading="lazy"><figcaption>Outdoor fireplace</figcaption></figure><figure><img src="https://chimneysplusct.com/wp-content/uploads/2013/04/CulturedStoneRefacing2Crop.jpg" alt="Cultured stone refacing" loading="lazy"><figcaption>Cultured stone refacing</figcaption></figure><figure><img src="https://chimneysplusct.com/wp-content/uploads/2013/03/BastardChimneyFinished.jpg" alt="Finished chimney" loading="lazy"><figcaption>Finished chimney</figcaption></figure></div></div></section>
+<section><div class="wrap"><div class="area"><div><h2>Serving all of Fairfield County and nearby towns</h2><p>Bethel, Danbury, Redding, Ridgefield, Wilton, Newtown, Brookfield, Weston, New Fairfield, Easton, Trumbull, Shelton and Southbury, and beyond.</p></div><a class="btn" href="#contact">Get a quote</a></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div><h2>Get a free quote</h2><div class="rule"></div>
+<p style="margin-bottom:20px;color:var(--mute)">Tell us about your chimney and we will get back to you.</p>
+<form onsubmit="event.preventDefault();this.innerHTML='<p><b>This is a design preview. The form is not connected yet.</b></p>'">
+<input placeholder="Your name" required><input type="tel" placeholder="Phone number" required>
+<select><option>What do you need?</option><option>Cleaning or sweeping</option><option>Repair</option><option>Relining</option><option>Cap or flashing</option><option>Rebuild</option></select>
+<textarea placeholder="Briefly describe the job"></textarea><button class="btn" type="submit">Request quote</button></form></div>
+<dl class="info"><h2>Chimneys Plus</h2><div class="rule"></div>
+<dt>Phone</dt><dd><a href="tel:2037443561">(203) 744-3561</a></dd><dt>Address</dt><dd>4 Westview Dr.<br>Bethel, CT 06801</dd>
+<dt>Email</dt><dd><a href="mailto:info@chimneysplusct.com">info@chimneysplusct.com</a></dd></dl></div></section>
+<footer><div class="wrap"><span>© Chimneys Plus, Bethel, CT</span><span>Unofficial redesign concept. Not the live website.</span></div></footer>
+<a class="sticky" href="tel:2037443561">Tap to call (203) 744-3561</a></body></html>
