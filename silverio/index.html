@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A. Silverio Asphalt Paving | Danbury, CT</title>
+<meta name="description" content="Asphalt paving, masonry, excavation and drainage in Danbury, CT. Family owned, in business since 1980. Free estimates. Call 203-748-5649.">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#25282a;      /* their text charcoal */
+  --navy:#c8571b;     /* their call button */
+  --blue:#d9701f;     /* their link blue */
+  --deep:#8f3c10;
+  --paper:#f3f3f1;
+  --line:#d8d9d6;
+  --mute:#555b66;
+  --sans:"Roboto","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);font-size:17px;line-height:1.65;color:#25282a;background:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+.topbar{background:var(--navy);color:#fff;font-size:15px;font-weight:700;letter-spacing:.3px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:16px;padding-bottom:16px}
+.logo{font-size:32px;font-weight:300;color:var(--ink);letter-spacing:-.3px}
+.logo b{font-weight:900;color:var(--navy)}
+nav{display:flex;gap:28px;font-weight:700;font-size:14px;letter-spacing:.8px;text-transform:uppercase}
+nav a{color:var(--ink);padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--blue);border-color:var(--blue)}
+.btn{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:16px;padding:13px 26px;border-radius:3px;border:2px solid var(--navy)}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.light:hover{background:var(--paper);border-color:var(--paper)}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.line:hover{background:rgba(255,255,255,.12)}
+
+.hero{background:linear-gradient(110deg,#171a21 0%,#1f2a4d 60%,#8f3c10 100%);color:#fff}
+.hero .wrap{padding-top:90px;padding-bottom:94px}
+.kicker{font-size:15px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#f2c29e;margin-bottom:12px}
+h1{font-weight:900;font-size:56px;line-height:1.05;max-width:720px;margin-bottom:20px;letter-spacing:-.8px}
+.hero p{font-size:20px;max-width:600px;color:#e9e9e6;margin-bottom:30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+
+.proof{background:var(--paper);border-bottom:1px solid var(--line)}
+.proof .wrap{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px;font-size:15.5px;color:var(--mute)}
+.proof b{color:var(--ink);font-weight:700}
+
+section{padding:76px 0}
+h2{font-weight:900;font-size:36px;line-height:1.15;color:var(--ink);margin-bottom:16px;letter-spacing:-.4px}
+.rule{width:56px;height:4px;background:var(--blue);margin:0 0 26px}
+.lead{color:var(--mute);max-width:720px;margin-bottom:34px}
+
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.val{padding:22px 0;border-top:1px solid var(--line)}
+.val h3{font-size:21px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.val p{color:var(--mute);font-size:16.5px}
+
+.services{background:var(--paper)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.svc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);padding:28px 26px}
+.svc h3{font-size:24px;font-weight:700;color:var(--ink);margin-bottom:6px}
+.svc .tag{color:var(--mute);font-size:16px;margin-bottom:14px}
+.svc ul{list-style:none}
+.svc li{font-size:16px;padding:6px 0;border-top:1px solid #e9eae7;color:#333a45}
+
+.creds{background:var(--ink);color:#fff;padding:54px 0}
+.creds .wrap{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.creds p{font-size:28px;font-weight:700;line-height:1.3;max-width:640px}
+.creds ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;font-size:16px;color:#d4d6d3}
+
+.area{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;border:2px solid var(--navy);border-radius:3px;padding:32px 36px}
+.area h2{font-size:28px;margin:0 0 6px;max-width:640px}
+.area p{color:var(--mute);max-width:640px}
+
+.contact{background:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+form{display:grid;gap:12px}
+input,select,textarea{font:inherit;font-size:16.5px;padding:13px 14px;border:1px solid #c9ccc8;border-radius:3px;background:#fff;width:100%}
+textarea{min-height:120px;resize:vertical}
+.info dt{font-weight:700;color:var(--navy);font-size:13px;text-transform:uppercase;letter-spacing:1.2px;margin-top:18px}
+.info dd{font-size:19px}
+.info a{color:var(--blue);font-weight:700}
+
+footer{background:#17191b;color:#a3a7a8;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.sticky{display:none}
+
+@media(max-width:900px){
+  body{font-size:16.5px;padding-bottom:56px}
+  nav{display:none}
+  .logo{font-size:26px}
+  h1{font-size:38px}
+  .hero .wrap{padding-top:56px;padding-bottom:60px}
+  .vals,.svc-grid,.contact .wrap{grid-template-columns:1fr}
+  section{padding:54px 0}
+  .creds p{font-size:23px}
+  .area{padding:26px 22px}
+  header .btn{display:none}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--navy);color:#fff;text-align:center;font-weight:700;font-size:18px;padding:15px;z-index:9}
+}
+</style><style>.logoimg{height:58px;width:auto;display:block}.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.pg figure{background:#fff;border:1px solid var(--line)}.pg img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.pg figcaption{padding:10px 12px;font-weight:700;font-size:15px}@media(max-width:900px){.pg{grid-template-columns:repeat(2,1fr)}}</style>
+</head><body>
+<div class="topbar"><div class="wrap"><span>FREE ESTIMATES: 203-748-5649</span><span>Danbury, CT. In business since 1980</span></div></div>
+<header><div class="wrap"><a href="#top"><img class="logoimg" src="https://asilveriopaving.com/wp-content/uploads/2018/03/logo.png" alt="A. Silverio Asphalt Paving"></a>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="btn" href="tel:2037485649">203-748-5649</a></div></header>
+<div class="hero" id="top"><div class="wrap"><div class="kicker">Second-generation family business</div>
+<h1>First impressions are lasting impressions</h1>
+<p>Residential and commercial asphalt paving, driveways, masonry, excavation and drainage, done by a Danbury family company in business since 1980.</p>
+<div class="cta"><a class="btn light" href="tel:2037485649">Call 203-748-5649</a><a class="btn line" href="#contact">Get a free estimate</a></div></div></div>
+<div class="proof"><div class="wrap"><span><b>Since 1980</b></span><span><b>Family</b> owned, second generation</span><span><b>Residential</b> and <b>commercial</b></span><span><b>Free</b> estimates</span></div></div>
+<section id="services"><div class="wrap"><h2>What we do</h2><div class="rule"></div>
+<div class="svc-grid" style="margin-top:10px">
+<div class="svc"><h3>Asphalt paving</h3><p class="tag">Residential and commercial.</p><ul><li>New driveways</li><li>Parking lots</li><li>Curb appeal upgrades</li></ul></div>
+<div class="svc"><h3>Masonry</h3><p class="tag">Built to last.</p><ul><li>Walls and walkways</li><li>Steps and patios</li><li>Repairs</li></ul></div>
+<div class="svc"><h3>Excavation and drainage</h3><p class="tag">Done right underground.</p><ul><li>Footing drains</li><li>Grade swales</li><li>Strip drains</li></ul></div></div></div></section>
+<section class="services" id="about"><div class="wrap"><div class="area"><div><h2>Serving Danbury and the surrounding area</h2><p>Call for a free estimate on your driveway, lot or drainage project.</p></div><a class="btn" href="tel:2037485649">Call now</a></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div><h2>Free estimate</h2><div class="rule"></div>
+<p style="margin-bottom:20px;color:var(--mute)">Tell us about your project and we will get back to you.</p>
+<form onsubmit="event.preventDefault();this.innerHTML='<p><b>This is a design preview. The form is not connected yet.</b></p>'">
+<input placeholder="Your name" required><input type="tel" placeholder="Phone number" required>
+<select><option>What do you need?</option><option>Driveway paving</option><option>Parking lot</option><option>Masonry</option><option>Drainage</option><option>Excavation</option></select>
+<textarea placeholder="Briefly describe the project"></textarea><button class="btn" type="submit">Request estimate</button></form></div>
+<dl class="info"><h2>A. Silverio Asphalt Paving Inc.</h2><div class="rule"></div>
+<dt>Phone</dt><dd><a href="tel:2037485649">203-748-5649</a></dd><dt>Location</dt><dd>Danbury, CT</dd>
+<dt>Email</dt><dd><a href="mailto:office@silveriopaving.com">office@silveriopaving.com</a></dd></dl></div></section>
+<footer><div class="wrap"><span>© A. Silverio Asphalt Paving Inc., Danbury, CT</span><span>Unofficial redesign concept. Not the live website.</span></div></footer>
+<a class="sticky" href="tel:2037485649">Tap to call 203-748-5649</a></body></html>
