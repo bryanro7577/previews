@@ -30,3 +30,8 @@ body{background:radial-gradient(circle at 50% 0,#1a6a3e,#0d3b22 60%) fixed}heade
 .svc li{background:#fbf7ea;color:#14351f;border-radius:14px;padding:24px;box-shadow:0 10px 30px #0006}.svc li:nth-child(odd) .n:before{content:"\2660  "}.svc li:nth-child(even) .n:before{content:"\2665  ";color:#b3261e}
 blockquote{background:#fbf7ea;color:#14351f;border-radius:14px}
 .photo{min-height:380px;background:linear-gradient(#0006,#0006),url(https://lirp.cdn-website.com/ae06e160/dms3rep/multi/opt/banner05-1920x1280-1920w.jpg) center/cover;display:grid;place-items:center;text-align:center}
+.svc{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))!important;gap:8px 56px!important;min-height:0!important;background:none!important;border:0!important;padding:0!important;justify-items:stretch!important}
+.svc li,.svc li:nth-child(n),.svc li:hover{display:block!important;background:none!important;color:inherit!important;border:0!important;border-top:1px solid var(--line)!important;outline:0!important;border-radius:0!important;box-shadow:none!important;padding:22px 0!important;width:auto!important;height:auto!important;text-align:left!important}
+.svc .n{display:none!important}.svc h3{margin:0 0 .3em!important;color:inherit!important}
+.chips{gap:6px 28px!important}.chips li{border:0!important;background:none!important;color:inherit!important;padding:4px 0!important;border-radius:0!important;box-shadow:none!important}
+blockquote{background:none!important;color:inherit!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:18px 0!important;transform:none!important}

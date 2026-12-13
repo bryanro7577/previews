@@ -26,3 +26,8 @@ body{background-image:linear-gradient(#ffffff18 1px,transparent 1px),linear-grad
 .draw{border:2px solid #fff;padding:clamp(24px,5vw,60px);position:relative}.draw:before,.draw:after{content:"+";position:absolute;font-size:2.4rem;line-height:0}.draw:before{left:-11px;top:0}.draw:after{right:-11px;bottom:0}
 .dim{display:flex;align-items:center;gap:12px;margin:30px 0 0}.dim:before,.dim:after{content:"";flex:1;border-top:1px solid #fff}
 .svc li{border:2px dashed #fff;padding:26px}.gal figure{border:2px solid #fff;padding:10px}
+.svc{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))!important;gap:8px 56px!important;min-height:0!important;background:none!important;border:0!important;padding:0!important;justify-items:stretch!important}
+.svc li,.svc li:nth-child(n),.svc li:hover{display:block!important;background:none!important;color:inherit!important;border:0!important;border-top:1px solid var(--line)!important;outline:0!important;border-radius:0!important;box-shadow:none!important;padding:22px 0!important;width:auto!important;height:auto!important;text-align:left!important}
+.svc .n{display:none!important}.svc h3{margin:0 0 .3em!important;color:inherit!important}
+.chips{gap:6px 28px!important}.chips li{border:0!important;background:none!important;color:inherit!important;padding:4px 0!important;border-radius:0!important;box-shadow:none!important}
+blockquote{background:none!important;color:inherit!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:18px 0!important;transform:none!important}
