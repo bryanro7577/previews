@@ -192,3 +192,20 @@ a{color:inherit}
 .qcard h2{color:var(--ink)}
 .qcard .sub,.qcard .fine{color:var(--muted)}
 .qcard input{border:1px solid var(--line);background:var(--paper)}
+
+/* everything light, like the ad tool */
+.sec-dark{background:var(--tint);color:var(--ink)}
+.sec-dark h2{color:var(--ink)}
+.sec-dark .prose p{color:var(--ink)}
+.plist a{background:#fff;color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--acc)}
+.plist a:hover{background:var(--tint)}
+.pm{color:var(--muted)}
+.pgo{color:var(--acc)}
+.cta-band{background:var(--tint);color:var(--ink);border-top:1px solid var(--line)}
+.cta-band h2{color:var(--ink)}
+.cta-band p{color:var(--muted)}
+.cta-band .btn-ghost{color:var(--ink);border-color:var(--ink)}
+.foot{background:#c4e3f0;color:var(--ink);border-top:1px solid var(--line)}
+.foot h2,.foot .mark{color:var(--ink)}
+.foot p{color:var(--muted)}
+.foot a{color:var(--ink)}
