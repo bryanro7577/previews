@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Gentile Tree Care | Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#5a9a2e;--gd:#2f5a14;--d:#161d24;--d2:#1c232b;--t:#2d3a46;--l:#f1f4f2;--gold:#f4c542}
+*{box-sizing:border-box}body{margin:0;font-family:'Montserrat',system-ui,sans-serif;color:var(--d);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.note{background:#0e1318;color:#aeb8c0;font-size:12px;text-align:center;padding:6px 12px}
+/* nav */
+header{background:var(--d2);border-bottom:3px solid var(--g);position:sticky;top:0;z-index:10}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.logo img{height:54px;width:auto}
+nav{display:flex;gap:28px;font-weight:700;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:#fff;flex-wrap:wrap}
+nav a:hover{color:var(--g)}
+.hbtns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:14px 22px;border-radius:4px;border:0;cursor:pointer;font-family:inherit}
+.btn.g{background:var(--g);color:#fff}.btn.w2{background:#fff;color:var(--d)}.btn.o{border:2px solid #fff;color:#fff;padding:12px 22px}
+.btn:hover{filter:brightness(1.08)}
+/* hero */
+.hero{position:relative;background:#0e1318 url('https://irp.cdn-website.com/abc6a1a8/dms3rep/multi/opt/media6-1800x1350-1920w.jpg') center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:rgba(14,19,24,.62)}
+.hero .w{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:48px;padding-top:80px;padding-bottom:80px}
+.hl{flex:1 1 480px;max-width:580px;color:#fff}
+.hl h1{margin:0;font-size:clamp(34px,4.6vw,52px);line-height:1.1;font-weight:800;text-transform:uppercase}
+.hl p{margin:22px 0 0;font-size:17px;font-weight:500;color:#e8eef2;max-width:520px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.card{flex:0 1 420px;min-width:300px;background:var(--d2);border:1px solid #33414e;border-radius:6px;padding:32px;box-shadow:0 20px 44px rgba(0,0,0,.4);color:#fff}
+.card img{height:84px;width:auto;margin:0 auto}
+.card h2{margin:16px 0 20px;text-align:center;font-size:25px;font-weight:800;text-transform:uppercase}
+.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1 1 140px;min-width:0}
+label.f{display:block;font-size:12px;font-weight:700;margin:0 0 6px}
+.card input[type=text],.card input[type=tel],.card textarea{width:100%;padding:12px;border:0;border-radius:3px;font:14px inherit;font-family:inherit;background:#fff;color:var(--d)}
+.card textarea{resize:none;margin-bottom:0}
+.fld{margin-top:14px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:11px;line-height:1.5;color:#c4ced6;margin-top:14px}.chk input{margin-top:3px}
+.send{width:100%;margin-top:16px;background:var(--g);color:#fff;border:0;border-radius:3px;padding:16px;font:800 16px 'Montserrat',sans-serif;letter-spacing:.08em;cursor:pointer}
+/* strip */
+.strip{background:var(--g);color:#fff;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:.07em}
+.strip .w{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 44px;padding-top:16px;padding-bottom:16px}
+/* sections */
+section{padding:80px 0}
+.h2{margin:0;font-size:32px;font-weight:800;text-transform:uppercase;display:flex;align-items:center;gap:16px}
+.h2:after{content:"";flex:1;height:2px;background:var(--g);min-width:40px}
+.tag{display:inline-block;background:var(--g);color:#fff;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:2px;margin-bottom:14px}
+.dark{background:var(--d2);color:#fff}.dark p{color:#dbe3e8}
+.split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}.split>*{flex:1 1 420px;min-width:0}
+.split img{width:100%;height:420px;object-fit:cover;border-radius:4px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.badges span{border:1px solid var(--g);color:#9fd36e;font-weight:700;font-size:13px;padding:9px 16px;border-radius:999px}
+/* services */
+.tiles{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.tile{position:relative;overflow:hidden;border-radius:4px;background:#000}
+.tile img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}.tile:hover img{transform:scale(1.04)}
+.tile b{position:absolute;left:0;right:0;bottom:0;background:rgba(14,19,24,.92);color:#fff;font-size:15px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;padding:16px 16px 4px}
+.tile span{position:absolute;left:0;right:0;bottom:0;transform:translateY(0)}
+.tcap{background:rgba(14,19,24,.92);color:#fff;padding:16px;position:absolute;left:0;right:0;bottom:0}
+.tcap b{position:static;background:none;padding:0;display:block;font-size:15px;font-weight:800;text-transform:uppercase}
+.tcap p{margin:6px 0 0;font-size:13px;color:#cfd8de;line-height:1.5}
+/* steps */
+.steps{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.step{background:#fff;padding:28px;border-radius:4px;border-top:4px solid var(--g)}
+.step b{display:block;font-weight:800;font-size:15px;text-transform:uppercase}.step p{margin:10px 0 0;font-size:15px;color:var(--t)}
+.tint{background:var(--l)}
+/* reviews */
+.rev{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.rv{background:#fff;padding:28px;border-radius:4px}
+.stars{color:#b7860b;font-size:18px;letter-spacing:.1em}
+.rv p{margin:12px 0 0;font-size:16px;color:var(--t)}.rv small{display:block;margin-top:14px;font-weight:700;font-size:13px}
+.gbox{margin:40px auto 0;max-width:340px;background:var(--d);color:#fff;text-align:center;padding:24px;border-radius:4px;border:2px solid var(--g)}
+.gbox b{font-size:18px;text-transform:uppercase}.gbox .stars{color:var(--gold);font-size:20px;margin-top:4px}
+/* faq */
+.faq{max-width:900px;margin:32px auto 0;border-top:1px solid #d4dbe0}
+details{border-bottom:1px solid #d4dbe0;padding:22px 0}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-weight:700;font-size:17px}
+summary::-webkit-details-marker{display:none}summary i{font-style:normal;font-size:24px;line-height:1;color:var(--g);transition:transform .2s}details[open] summary i{transform:rotate(45deg)}
+details p{margin:14px 0 0;font-size:15px;color:var(--t)}
+footer{background:#0e1318;color:#aeb8c0;font-size:14px}
+footer .w{padding-top:44px;padding-bottom:90px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-size:18px;text-transform:uppercase;letter-spacing:.04em}
+.bar{display:none}
+@media(max-width:760px){nav{display:none}section{padding:56px 0}.split img{height:280px}
+.bar{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--g);color:#fff;text-align:center;font-weight:800;padding:16px;z-index:20}}
+</style></head><body>
+<div class="note">Unofficial redesign concept. Not the live website.</div>
+
+<header><div class="w">
+<a class="logo" href="#top"><img src="https://irp-cdn.multiscreensite.com/abc6a1a8/T7mU8FVUSGEtF0Qd5q7w_gentile%20logo.png" alt="Gentile Tree Care"></a>
+<nav><a href="#top">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#areas">Service Areas</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<div class="hbtns"><a class="btn g" href="#contact">Get Free Quote</a><a class="btn w2" href="tel:+18607177218">(860) 717-7218</a></div>
+</div></header>
+
+<div class="hero" id="top"><div class="w">
+<div class="hl">
+<h1>Tree removal and tree care in New Milford, CT</h1>
+<p>Owner Sam Gentile is a licensed Connecticut arborist with over 20 years in the trade. Serving Litchfield and Fairfield Counties.</p>
+<div class="acts"><a class="btn g" href="tel:+18607177218">Call 860-717-7218</a><a class="btn o" href="#services">Our Services</a></div>
+</div>
+<form class="card" id="contact" action="mailto:gentiletreecare@charter.net" method="post" enctype="text/plain">
+<img src="https://irp-cdn.multiscreensite.com/abc6a1a8/T7mU8FVUSGEtF0Qd5q7w_gentile%20logo.png" alt="Gentile Tree Care">
+<h2>Get a Free Quote</h2>
+<div class="row"><div><label class="f" for="n">Full Name *</label><input id="n" name="name" type="text" placeholder="John Smith" required></div>
+<div><label class="f" for="p">Phone *</label><input id="p" name="phone" type="tel" placeholder="(860) 555-1234" required></div></div>
+<div class="fld"><label class="f" for="m">Short message about your needs *</label><textarea id="m" name="message" rows="3" placeholder="Tell us which tree and what town. We call you back." required></textarea></div>
+<label class="chk"><input type="checkbox"><span>I agree to terms &amp; conditions provided by the company. By providing my phone number, I agree to receive text messages from the business.</span></label>
+<button class="send" type="submit">SEND</button>
+</form>
+</div></div>
+
+<div class="strip"><div class="w"><span>Licensed arborist</span><span>Insured</span><span>Emergency service</span><span>Free quotes</span></div></div>
+
+<section class="dark" id="about"><div class="w split">
+<div>
+<h2 class="h2">About Us</h2>
+<p style="margin-top:24px;font-size:16px">Gentile Tree Care is a New Milford, CT tree service run by Sam Gentile, a licensed Connecticut arborist with over 20 years in the trade. Residential and commercial work, with the right equipment for the job, from bucket truck takedowns near wires to careful pruning on healthy trees.</p>
+<div class="badges"><span>Licensed arborist</span><span>Fully insured</span><span>Free quotes</span></div>
+</div>
+<img src="https://irp.cdn-website.com/abc6a1a8/dms3rep/multi/opt/_T4B7088-Edit-2-1920w.jpg" alt="Gentile crew at work">
+</div></section>
+
+<section id="services"><div class="w">
+<span class="tag">What we are best at</span>
+<h2 class="h2">Our Services</h2>
+<div class="tiles">
+<div class="tile"><img src="https://irp.cdn-website.com/abc6a1a8/dms3rep/multi/opt/Photo1-600h.jpg" alt="Tree removal"><div class="tcap"><b>Tree removal</b><p>Bucket truck and climbing crews for takedowns, including near wires.</p></div></div>
+<div class="tile"><img src="https://irp.cdn-website.com/abc6a1a8/dms3rep/multi/opt/_T4B6997-Edit-600h.jpg" alt="Pruning and cabling"><div class="tcap"><b>Pruning and cabling</b><p>Keep healthy trees healthy and support the weak ones.</p></div></div>
+<div class="tile"><img src="https://irp.cdn-website.com/abc6a1a8/dms3rep/multi/opt/_T4B7051-Edit-600h.jpg" alt="Storm cleanup"><div class="tcap"><b>Storm cleanup</b><p>Emergency service when a tree comes down and you need it gone.</p></div></div>
+</div></div></section>
+
+<section class="tint"><div class="w">
+<h2 class="h2">How It Works</h2>
+<div class="steps">
+<div class="step"><b>Call or send the form</b><p>Tell us which tree and what town. We call you back.</p></div>
+<div class="step"><b>Get a clear quote</b><p>We look at the job and give you the price before any work starts.</p></div>
+<div class="step"><b>We get it done</b><p>We do the work, clean up and leave the yard the way we found it.</p></div>
+</div></div></section>
+
+<section id="areas"><div class="w">
+<h2 class="h2">Service Areas</h2>
+<p style="margin-top:22px;font-size:16px;color:var(--t)">New Milford, Brookfield, Ridgefield, Bethel, Sherman and Danbury and the surrounding towns.</p>
+</div></section>
+
+<section class="tint" id="reviews"><div class="w">
+<h2 class="h2">What Customers Say</h2>
+<div class="rev">
+<div class="rv"><div class="stars">★★★★★</div><p>"Sam does great work, on time, and at very fair prices."</p><small>Brandon C., review shown on your current website</small></div>
+<div class="rv"><div class="stars">★★★★★</div><p>"Very professional, prompt, courteous, no hidden charges or fees."</p><small>Jo R., review shown on your current website</small></div>
+</div>
+<div class="gbox"><b>Review us on Google</b><div class="stars">★★★★★</div></div>
+</div></section>
+
+<section><div class="w">
+<h2 class="h2" style="justify-content:center">Frequently Asked Questions</h2>
+<div class="faq">
+<details><summary>Do you give free quotes?<i>+</i></summary><p>Yes. Call or send the form and we will tell you what the job should cost before any work starts.</p></details>
+<details><summary>Are you licensed and insured?<i>+</i></summary><p>Yes. Sam is a licensed Connecticut arborist. LIC. #S5764, REG. #B3024, HIC. 0645363.</p></details>
+<details><summary>Do you do emergency work?<i>+</i></summary><p>Yes. When a tree comes down, call 860-717-7218.</p></details>
+<details><summary>What towns do you serve?<i>+</i></summary><p>New Milford, Brookfield, Ridgefield, Bethel, Sherman, Danbury and the surrounding towns.</p></details>
+</div></div></section>
+
+<footer><div class="w">
+<div><b>Gentile Tree Care, LLC</b><br>New Milford, CT &middot; 860-717-7218<br>LIC. #S5764 &bull; REG. #B3024 &bull; HIC. 0645363<br><span style="font-size:12px">Unofficial redesign concept. Not the live website.</span></div>
+<a class="btn g" href="#contact">Get Free Quote</a>
+</div></footer>
+<a class="bar" href="tel:+18607177218">Call 860-717-7218</a>
+</body></html>
