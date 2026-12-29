@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>FSM Services, Inc. | Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--lt:#f3a35c;--g:#b8560f;--gd:#8a3f08;--d:#1a1c1f;--d2:#212428;--t:#2d3a46;--l:#f1f4f2;--gold:#f4c542}
+*{box-sizing:border-box}body{margin:0;font-family:'Montserrat',system-ui,sans-serif;color:var(--d);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.note{background:#0e1318;color:#aeb8c0;font-size:12px;text-align:center;padding:6px 12px}
+/* nav */
+header{background:var(--d2);border-bottom:3px solid var(--g);position:sticky;top:0;z-index:10}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.logo img{height:54px;width:auto}
+nav{display:flex;gap:28px;font-weight:700;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:#fff;flex-wrap:wrap}
+nav a:hover{color:var(--g)}
+.hbtns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:14px 22px;border-radius:4px;border:0;cursor:pointer;font-family:inherit}
+.btn.g{background:var(--g);color:#fff}.btn.w2{background:#fff;color:var(--d)}.btn.o{border:2px solid #fff;color:#fff;padding:12px 22px}
+.btn:hover{filter:brightness(1.08)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:#0e1318}
+
+.hero .w{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:48px;padding-top:80px;padding-bottom:80px}
+.hl{flex:1 1 480px;max-width:580px;color:#fff}
+.hl h1{margin:0;font-size:clamp(34px,4.6vw,52px);line-height:1.1;font-weight:800;text-transform:uppercase}
+.hl p{margin:22px 0 0;font-size:17px;font-weight:500;color:#e8eef2;max-width:520px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.card{flex:0 1 420px;min-width:300px;background:var(--d2);border:1px solid #33414e;border-radius:6px;padding:32px;box-shadow:0 20px 44px rgba(0,0,0,.4);color:#fff}
+.card img{height:84px;width:auto;margin:0 auto}
+.card h2{margin:16px 0 20px;text-align:center;font-size:25px;font-weight:800;text-transform:uppercase}
+.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1 1 140px;min-width:0}
+label.f{display:block;font-size:12px;font-weight:700;margin:0 0 6px}
+.card input[type=text],.card input[type=tel],.card textarea{width:100%;padding:12px;border:0;border-radius:3px;font:14px inherit;font-family:inherit;background:#fff;color:var(--d)}
+.card textarea{resize:none;margin-bottom:0}
+.fld{margin-top:14px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:11px;line-height:1.5;color:#c4ced6;margin-top:14px}.chk input{margin-top:3px}
+.send{width:100%;margin-top:16px;background:var(--g);color:#fff;border:0;border-radius:3px;padding:16px;font:800 16px 'Montserrat',sans-serif;letter-spacing:.08em;cursor:pointer}
+/* strip */
+.strip{background:var(--g);color:#fff;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:.07em}
+.strip .w{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 44px;padding-top:16px;padding-bottom:16px}
+/* sections */
+section{padding:80px 0}
+.h2{margin:0;font-size:32px;font-weight:800;text-transform:uppercase;display:flex;align-items:center;gap:16px}
+.h2:after{content:"";flex:1;height:2px;background:var(--g);min-width:40px}
+.tag{display:inline-block;background:var(--g);color:#fff;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:2px;margin-bottom:14px}
+.dark{background:var(--d2);color:#fff}.dark p{color:#dbe3e8}
+.split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}.split>*{flex:1 1 420px;min-width:0}
+.split img{width:100%;height:420px;object-fit:cover;border-radius:4px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.badges span{border:1px solid var(--g);color:#9fd36e;font-weight:700;font-size:13px;padding:9px 16px;border-radius:999px}
+/* services */
+.tiles{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.tile{position:relative;overflow:hidden;border-radius:4px;background:#000}
+.tile img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}.tile:hover img{transform:scale(1.04)}
+.tile b{position:absolute;left:0;right:0;bottom:0;background:rgba(14,19,24,.92);color:#fff;font-size:15px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;padding:16px 16px 4px}
+.tile span{position:absolute;left:0;right:0;bottom:0;transform:translateY(0)}
+.tcap{background:rgba(14,19,24,.92);color:#fff;padding:16px;position:absolute;left:0;right:0;bottom:0}
+.tcap b{position:static;background:none;padding:0;display:block;font-size:15px;font-weight:800;text-transform:uppercase}
+.tcap p{margin:6px 0 0;font-size:13px;color:#cfd8de;line-height:1.5}
+/* steps */
+.steps{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.step{background:#fff;padding:28px;border-radius:4px;border-top:4px solid var(--g)}
+.step b{display:block;font-weight:800;font-size:15px;text-transform:uppercase}.step p{margin:10px 0 0;font-size:15px;color:var(--t)}
+.tint{background:var(--l)}
+/* reviews */
+.rev{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.rv{background:#fff;padding:28px;border-radius:4px}
+.stars{color:#b7860b;font-size:18px;letter-spacing:.1em}
+.rv p{margin:12px 0 0;font-size:16px;color:var(--t)}.rv small{display:block;margin-top:14px;font-weight:700;font-size:13px}
+.gbox{margin:40px auto 0;max-width:340px;background:var(--d);color:#fff;text-align:center;padding:24px;border-radius:4px;border:2px solid var(--g)}
+.gbox b{font-size:18px;text-transform:uppercase}.gbox .stars{color:var(--gold);font-size:20px;margin-top:4px}
+/* faq */
+.faq{max-width:900px;margin:32px auto 0;border-top:1px solid #d4dbe0}
+details{border-bottom:1px solid #d4dbe0;padding:22px 0}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-weight:700;font-size:17px}
+summary::-webkit-details-marker{display:none}summary i{font-style:normal;font-size:24px;line-height:1;color:var(--g);transition:transform .2s}details[open] summary i{transform:rotate(45deg)}
+details p{margin:14px 0 0;font-size:15px;color:var(--t)}
+footer{background:#0e1318;color:#aeb8c0;font-size:14px}
+footer .w{padding-top:44px;padding-bottom:90px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-size:18px;text-transform:uppercase;letter-spacing:.04em}
+.bar{display:none}
+@media(max-width:760px){nav{display:none}section{padding:56px 0}.split img{height:280px}
+.bar{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--g);color:#fff;text-align:center;font-weight:800;padding:16px;z-index:20}}
+
+.logo{color:#fff;font-weight:800;font-size:21px;letter-spacing:.03em;text-transform:uppercase;line-height:1.15}.logo small{display:block;font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--lt)}
+.hero svg.bg{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
+.eye{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--lt);margin:0 0 14px!important}
+.card h2{margin:0 0 20px}.card input[type=email]{width:100%;padding:12px;border:0;border-radius:3px;font-size:14px;font-family:inherit}
+.cards{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.c{background:#fff;border:1px solid #dde3e0;border-left:5px solid var(--g);border-radius:4px;padding:26px}
+.c b{display:block;font-size:16px;font-weight:800;text-transform:uppercase}.c p{margin:10px 0 0;font-size:15px;color:var(--t)}
+.big{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.big div{background:rgba(255,255,255,.06);border:1px solid #33414e;border-radius:4px;padding:24px 20px}.big b{display:block;font-size:26px;font-weight:800;color:var(--lt);line-height:1.15}.big span{font-size:14px;color:#dbe3e8}
+.list{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.list li{background:rgba(255,255,255,.06);border-left:4px solid var(--g);padding:16px 18px;font-weight:700;border-radius:3px}
+.badges span{color:var(--lt)}.note2{margin-top:14px;font-size:12px;color:#c4ced6}
+@media(max-width:760px){.hero .w{padding-top:48px;padding-bottom:56px;gap:32px}.card{min-width:0;flex:1 1 100%;padding:24px}.hbtns .w2{display:none}.logo{font-size:17px}.hbtns .btn{padding:12px 14px;font-size:12px}.hl{flex-basis:100%}.split>*{flex-basis:100%}.big b{font-size:20px}}
+</style></head><body>
+<div class="note">Unofficial redesign concept. Not the live website.</div>
+<header><div class="w"><a class="logo" href="#top">FSM Services<small>New Milford, CT</small></a>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
+<div class="hbtns"><a class="btn g" href="#contact">Get a Free Estimate</a><a class="btn w2" href="tel:+18603551595">860-355-1595</a></div></div></header>
+<div class="hero" id="top"><svg class="bg" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" fill="none" stroke="var(--lt)" stroke-width="2" aria-hidden="true"><path d="M-20 20 C 200 -70 380 100 620 10 S 1020 90 1240 -20"/><path d="M-20 62 C 200 -24 380 137 620 52 S 1020 126 1240 22"/><path d="M-20 104 C 200 22 380 174 620 94 S 1020 162 1240 64"/><path d="M-20 146 C 200 68 380 211 620 136 S 1020 198 1240 106"/><path d="M-20 188 C 200 114 380 248 620 178 S 1020 234 1240 148"/><path d="M-20 230 C 200 160 380 285 620 220 S 1020 270 1240 190"/><path d="M-20 272 C 200 206 380 322 620 262 S 1020 306 1240 232"/><path d="M-20 314 C 200 252 380 359 620 304 S 1020 342 1240 274"/><path d="M-20 356 C 200 298 380 396 620 346 S 1020 378 1240 316"/><path d="M-20 398 C 200 344 380 433 620 388 S 1020 414 1240 358"/><path d="M-20 440 C 200 390 380 470 620 430 S 1020 450 1240 400"/><path d="M-20 482 C 200 436 380 507 620 472 S 1020 486 1240 442"/><path d="M-20 524 C 200 482 380 544 620 514 S 1020 522 1240 484"/><path d="M-20 566 C 200 528 380 581 620 556 S 1020 558 1240 526"/><path d="M-20 608 C 200 574 380 618 620 598 S 1020 594 1240 568"/><path d="M-20 650 C 200 620 380 655 620 640 S 1020 630 1240 610"/></svg><div class="w"><div class="hl"><p class="eye">Working since 1972</p><h1>Excavation and site work in western Connecticut</h1><p>From septic systems and pool sites to mass excavation for commercial and municipal jobs. Family owned and operated.</p>
+<div class="acts"><a class="btn g" href="tel:+18603551595">Call 860-355-1595</a><a class="btn o" href="#services">Our Services</a></div></div>
+<form class="card" id="contact" action="mailto:Info@FSMServices.com" method="post" enctype="text/plain"><h2>Get a Free Estimate</h2>
+<div class="row"><div><label class="f" for="n">Full Name *</label><input id="n" name="name" type="text" required></div><div><label class="f" for="p">Phone *</label><input id="p" name="phone" type="tel" required></div></div>
+<div class="fld"><label class="f" for="t">Town</label><input id="t" name="town" type="text"></div>
+<div class="fld"><label class="f" for="m">What do you need done? *</label><textarea id="m" name="message" rows="3" required></textarea></div>
+<button class="send" type="submit">SEND</button></form></div></div>
+<div class="strip"><div class="w"><span>Family owned</span><span>Since 1972</span><span>Fully insured and bonded</span><span>Free estimates</span></div></div>
+<section class="dark" id="commercial"><div class="w"><span class="tag">For builders, businesses and towns</span><h2 class="h2">Commercial and Municipal</h2>
+<p style="margin-top:22px;font-size:17px;max-width:760px">Heavy equipment, laser and GPS controlled grading, and trucking. We take care of the planning, scheduling, permits and materials.</p>
+<ul class="list"><li>Mass excavation and site development</li><li>Laser and GPS controlled grading</li><li>Land clearing and rock hammering</li><li>Storm water management</li><li>Drainage and utilities</li><li>Retaining walls</li><li>Trucking</li></ul></div></section>
+<section id="services"><div class="w"><span class="tag">For homeowners</span><h2 class="h2">Residential Services</h2><div class="cards"><div class="c"><b>Excavation and site development</b><p>New homes and foundation excavation.</p></div><div class="c"><b>Septic, drainage and utilities</b><p>Septic systems, drainage systems and utility excavation.</p></div><div class="c"><b>Driveways and roads</b><p>Driveway and road installation.</p></div><div class="c"><b>Inground pool sites</b><p>Site excavation for inground pools.</p></div><div class="c"><b>Clearing and grading</b><p>Land clearing, grading, rock hammering and debris removal.</p></div><div class="c"><b>Walls and ponds</b><p>Retaining walls and pond dredging.</p></div></div></div></section>
+<section class="dark" id="about"><div class="w split"><div><h2 class="h2">About FSM</h2><p style="margin-top:24px;font-size:16px">FSM started in 1972 as a local landscaping, maintenance and lawn mowing company and grew into an excavation firm. Owner Frank Lasky worked for the founder before taking over. He is a self-taught heavy equipment operator who saw the chance to take on bigger jobs.</p></div><div class="big"><div><b>1972</b><span>Where the story begins</span></div><div><b>Family</b><span>Owned and operated</span></div><div><b>Insured</b><span>Fully insured and bonded</span></div><div><b>Hiring</b><span>CDL drivers and people willing to learn</span></div></div></div></section>
+<section class="tint"><div class="w"><h2 class="h2">How It Works</h2><div class="steps"><div class="step"><b>Call or send the form</b><p>Tell us about the job and what town it is in.</p></div><div class="step"><b>Get a free estimate</b><p>The estimate is based on your soil conditions and your property.</p></div><div class="step"><b>We handle the details</b><p>Planning, scheduling, permits and materials, then the work.</p></div></div></div></section>
+<section id="reviews"><div class="w"><h2 class="h2">What Customers Say</h2><div class="rev"><div class="rv" style="background:var(--l)"><p style="margin-top:0">"Your services were extremely valuable and very appreciated."</p><small>CT Department of Transportation, from your current website</small></div><div class="rv" style="background:var(--l)"><p style="margin-top:0">"... organized, well prepared with no-nonsense equipment"</p><small>Bob G., Candlewood Lake Club, New Milford, from your current website</small></div></div></div></section>
+<section class="tint" id="faq"><div class="w"><h2 class="h2">Common Questions</h2><div class="faq"><details><summary>Do you give free estimates?<i>+</i></summary><p>Yes. Call 860-355-1595 or send the form.</p></details><details><summary>Are you insured?<i>+</i></summary><p>Yes, FSM is fully insured and bonded.</p></details><details><summary>Do you take on commercial and municipal jobs?<i>+</i></summary><p>Yes. Mass excavation, grading, storm water, drainage, utilities, retaining walls and trucking.</p></details><details><summary>Where do you work?<i>+</i></summary><p>Western Connecticut and beyond. We are based in New Milford.</p></details><details><summary>Are you hiring?<i>+</i></summary><p>Openings change through the year. A clean CDL helps, and we train people who are willing to learn.</p></details></div></div></section>
+<footer><div class="w"><div><b>FSM Services, Inc.</b><br>P.O. Box 659, New Milford, CT 06776 &middot; 860-355-1595<br>Info@FSMServices.com<br><span style="font-size:12px">Unofficial redesign concept. Not the live website.</span></div><a class="btn g" href="#contact">Get a Free Estimate</a></div></footer>
+<a class="bar" href="tel:+18603551595">Call 860-355-1595</a>
+</body></html>
