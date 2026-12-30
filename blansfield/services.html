@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Blansfield Builders | Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--lt:#b9d3a4;--g:#3f6b2c;--gd:#264619;--d:#16210f;--d2:#14270c;--l:#f3f5f0;--t:#2d3a46;--gold:#f4c542}
+*{box-sizing:border-box}body{margin:0;font-family:'Montserrat',system-ui,sans-serif;color:var(--d);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.note{background:#0e1318;color:#aeb8c0;font-size:12px;text-align:center;padding:6px 12px}
+/* nav */
+header{background:var(--d2);border-bottom:3px solid var(--g);position:sticky;top:0;z-index:10}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.logo img{height:54px;width:auto}
+nav{display:flex;gap:28px;font-weight:700;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:#fff;flex-wrap:wrap}
+nav a:hover{color:var(--g)}
+.hbtns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:14px 22px;border-radius:4px;border:0;cursor:pointer;font-family:inherit}
+.btn.g{background:var(--g);color:#fff}.btn.w2{background:#fff;color:var(--d)}.btn.o{border:2px solid #fff;color:#fff;padding:12px 22px}
+.btn:hover{filter:brightness(1.08)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:#0e1318}
+
+.hero .w{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:48px;padding-top:80px;padding-bottom:80px}
+.hl{flex:1 1 480px;max-width:580px;color:#fff}
+.hl h1{margin:0;font-size:clamp(34px,4.6vw,52px);line-height:1.1;font-weight:800;text-transform:uppercase}
+.hl p{margin:22px 0 0;font-size:17px;font-weight:500;color:#e8eef2;max-width:520px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.card{flex:0 1 420px;min-width:300px;background:var(--d2);border:1px solid #33414e;border-radius:6px;padding:32px;box-shadow:0 20px 44px rgba(0,0,0,.4);color:#fff}
+.card img{height:84px;width:auto;margin:0 auto}
+.card h2{margin:16px 0 20px;text-align:center;font-size:25px;font-weight:800;text-transform:uppercase}
+.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1 1 140px;min-width:0}
+label.f{display:block;font-size:12px;font-weight:700;margin:0 0 6px}
+.card input[type=text],.card input[type=tel],.card textarea{width:100%;padding:12px;border:0;border-radius:3px;font:14px inherit;font-family:inherit;background:#fff;color:var(--d)}
+.card textarea{resize:none;margin-bottom:0}
+.fld{margin-top:14px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:11px;line-height:1.5;color:#c4ced6;margin-top:14px}.chk input{margin-top:3px}
+.send{width:100%;margin-top:16px;background:var(--g);color:#fff;border:0;border-radius:3px;padding:16px;font:800 16px 'Montserrat',sans-serif;letter-spacing:.08em;cursor:pointer}
+/* strip */
+.strip{background:var(--g);color:#fff;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:.07em}
+.strip .w{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 44px;padding-top:16px;padding-bottom:16px}
+/* sections */
+section{padding:80px 0}
+.h2{margin:0;font-size:32px;font-weight:800;text-transform:uppercase;display:flex;align-items:center;gap:16px}
+.h2:after{content:"";flex:1;height:2px;background:var(--g);min-width:40px}
+.tag{display:inline-block;background:var(--g);color:#fff;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:2px;margin-bottom:14px}
+.dark{background:var(--d2);color:#fff}.dark p{color:#dbe3e8}
+.split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}.split>*{flex:1 1 420px;min-width:0}
+.split img{width:100%;height:420px;object-fit:cover;border-radius:4px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.badges span{border:1px solid var(--g);color:#9fd36e;font-weight:700;font-size:13px;padding:9px 16px;border-radius:999px}
+/* services */
+.tiles{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.tile{position:relative;overflow:hidden;border-radius:4px;background:#000}
+.tile img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}.tile:hover img{transform:scale(1.04)}
+.tile b{position:absolute;left:0;right:0;bottom:0;background:rgba(14,19,24,.92);color:#fff;font-size:15px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;padding:16px 16px 4px}
+.tile span{position:absolute;left:0;right:0;bottom:0;transform:translateY(0)}
+.tcap{background:rgba(14,19,24,.92);color:#fff;padding:16px;position:absolute;left:0;right:0;bottom:0}
+.tcap b{position:static;background:none;padding:0;display:block;font-size:15px;font-weight:800;text-transform:uppercase}
+.tcap p{margin:6px 0 0;font-size:13px;color:#cfd8de;line-height:1.5}
+/* steps */
+.steps{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.step{background:#fff;padding:28px;border-radius:4px;border-top:4px solid var(--g)}
+.step b{display:block;font-weight:800;font-size:15px;text-transform:uppercase}.step p{margin:10px 0 0;font-size:15px;color:var(--t)}
+.tint{background:var(--l)}
+/* reviews */
+.rev{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.rv{background:#fff;padding:28px;border-radius:4px}
+.stars{color:#b7860b;font-size:18px;letter-spacing:.1em}
+.rv p{margin:12px 0 0;font-size:16px;color:var(--t)}.rv small{display:block;margin-top:14px;font-weight:700;font-size:13px}
+.gbox{margin:40px auto 0;max-width:340px;background:var(--d);color:#fff;text-align:center;padding:24px;border-radius:4px;border:2px solid var(--g)}
+.gbox b{font-size:18px;text-transform:uppercase}.gbox .stars{color:var(--gold);font-size:20px;margin-top:4px}
+/* faq */
+.faq{max-width:900px;margin:32px auto 0;border-top:1px solid #d4dbe0}
+details{border-bottom:1px solid #d4dbe0;padding:22px 0}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-weight:700;font-size:17px}
+summary::-webkit-details-marker{display:none}summary i{font-style:normal;font-size:24px;line-height:1;color:var(--g);transition:transform .2s}details[open] summary i{transform:rotate(45deg)}
+details p{margin:14px 0 0;font-size:15px;color:var(--t)}
+footer{background:#0e1318;color:#aeb8c0;font-size:14px}
+footer .w{padding-top:44px;padding-bottom:90px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-size:18px;text-transform:uppercase;letter-spacing:.04em}
+.bar{display:none}
+@media(max-width:760px){nav{display:none}section{padding:56px 0}.split img{height:280px}
+.bar{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--g);color:#fff;text-align:center;font-weight:800;padding:16px;z-index:20}}
+
+.logo{color:#fff;font-weight:800;font-size:21px;letter-spacing:.03em;text-transform:uppercase;line-height:1.15}.logo small{display:block;font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--lt)}
+.hero svg.bg{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
+.eye{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--lt);margin:0 0 14px!important}
+.card h2{margin:0 0 20px}.card input[type=email]{width:100%;padding:12px;border:0;border-radius:3px;font-size:14px;font-family:inherit}
+.cards{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.c{background:#fff;border:1px solid #dde3e0;border-left:5px solid var(--g);border-radius:4px;padding:26px}
+.c b{display:block;font-size:16px;font-weight:800;text-transform:uppercase}.c p{margin:10px 0 0;font-size:15px;color:var(--t)}
+.big{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.big div{background:rgba(255,255,255,.06);border:1px solid #33414e;border-radius:4px;padding:24px 20px}.big b{display:block;font-size:26px;font-weight:800;color:var(--lt);line-height:1.15}.big span{font-size:14px;color:#dbe3e8}
+.list{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.list li{background:rgba(255,255,255,.06);border-left:4px solid var(--g);padding:16px 18px;font-weight:700;border-radius:3px}
+.badges span{color:var(--lt)}.note2{margin-top:14px;font-size:12px;color:#c4ced6}
+@media(max-width:760px){.hero .w{padding-top:48px;padding-bottom:56px;gap:32px}.card{min-width:0;flex:1 1 100%;padding:24px}.hbtns .w2{display:none}.logo{font-size:17px}.hbtns .btn{padding:12px 14px;font-size:12px}.hl{flex-basis:100%}.split>*{flex-basis:100%}.big b{font-size:20px}}
+.logo img{height:52px;width:auto}
+.hero{background:#0e1318 url('img/hero-l.jpg') center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:rgba(14,19,24,.66)}
+.gal{margin-top:32px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr);gap:8px}.logo img{height:42px}}
+
+/* separate pages */
+nav a.on{color:var(--lt);border-bottom:2px solid var(--lt);padding-bottom:2px}nav a:hover{color:var(--lt)}
+.menu{display:none;background:none;border:2px solid #fff;color:#fff;border-radius:4px;font:800 12px Montserrat,sans-serif;letter-spacing:.06em;padding:10px 12px;cursor:pointer}
+.ph{position:relative;background:#0e1318 center/cover;color:#fff}.ph:before{content:"";position:absolute;inset:0;background:rgba(14,19,24,.7)}
+.ph .w{position:relative;padding-top:72px;padding-bottom:72px}.ph h1{margin:0;font-size:clamp(32px,4.4vw,48px);line-height:1.1;font-weight:800;text-transform:uppercase}.ph p{margin:16px 0 0;font-size:17px;font-weight:500;color:#e8eef2;max-width:620px}
+.more{margin-top:32px}.cta{background:var(--g);color:#fff}.cta .w{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;padding-top:40px;padding-bottom:40px}.cta b{font-size:24px;font-weight:800;text-transform:uppercase}
+.info{list-style:none;margin:26px 0 0;padding:0}.info li{padding:16px 0;border-bottom:1px solid #d4dbe0;font-size:17px;overflow-wrap:anywhere}.info small{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--g)}
+.split .card{flex:1 1 380px}
+@media(max-width:960px){nav{display:none;order:9;flex:1 0 100%;flex-direction:column;gap:0}nav.open{display:flex}nav a,nav a.on{padding:13px 0;border-bottom:1px solid #33414e}.menu{display:block}.hbtns .w2{display:none}}
+@media(max-width:760px){.split .card{flex:1 1 100%}.ph .w{padding-top:48px;padding-bottom:48px}.logo img{max-width:46vw;object-fit:contain;object-position:left}}
+@media(max-width:480px){.hbtns .btn.g{display:none}}
+
+/* contact page */
+.ph.tall .w{padding-top:110px;padding-bottom:72px}.ph .acts .btn{overflow-wrap:anywhere}
+.cwrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.cwrap h2{margin:0;font-size:24px;font-weight:800;text-transform:uppercase}
+.ic{display:flex;gap:16px;align-items:center;border:1px solid #dde3e0;border-radius:12px;padding:20px;margin-top:14px;overflow-wrap:anywhere}
+.ic svg{flex:none;width:46px;height:46px;padding:12px;border-radius:9px;background:var(--l);stroke:var(--g);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic b{display:block;font-size:14px}.ic span{font-size:16px;color:var(--t)}.ic div{min-width:0}
+.q{border:1px solid #dde3e0;border-radius:16px;padding:36px;box-shadow:0 16px 44px rgba(0,0,0,.08)}
+.q h2{font-size:32px;line-height:1.15}.q>p{margin:8px 0 0;color:var(--t)}
+.q h3{margin:28px 0 0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--g)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}.g2 .full{grid-column:1/-1}
+.q label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.q input,.q select,.q textarea{width:100%;padding:13px 14px;border:1px solid #d4dbd6;border-radius:9px;background:var(--l);color:var(--d);font:500 16px Montserrat,sans-serif}
+.q textarea{resize:vertical}.q :focus-visible{outline:2px solid var(--g);outline-offset:1px}
+.q .send{border-radius:9px;margin-top:22px}.q dl{margin:22px 0 0}.q dt{font-size:12px;font-weight:700;color:var(--g);margin-top:14px}.q dd{margin:2px 0 0;overflow-wrap:anywhere}
+.demo{font-size:13px!important;margin-top:20px!important}
+@media(max-width:860px){.cwrap{grid-template-columns:minmax(0,1fr)}.cwrap .q{order:-1}}
+@media(max-width:520px){.g2{grid-template-columns:minmax(0,1fr)}.q{padding:24px 18px}.q h2{font-size:26px}}
+.card dl{margin:16px 0 0}.card dt{font-size:12px;font-weight:700;color:var(--lt);margin-top:10px}.card dd{margin:2px 0 0;overflow-wrap:anywhere}.card h2:focus{outline:0}.ph .acts .btn.o{text-transform:none;letter-spacing:0}@media(max-width:480px){.ph .acts .btn.o{font-size:13px;padding:12px 14px}.ic{padding:16px;gap:12px}.ic span{font-size:15px}}</style></head><body>
+<div class="note">Unofficial redesign concept. Not the live website.</div>
+<header><div class="w"><a class="logo" href="./">Blansfield Builders<small>Certified Green Professional</small></a>
+<nav id="nav"><a href="./">Home</a><a href="services.html" class=on aria-current=page>Services</a><a href="work.html">Our Work</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+<div class="hbtns"><a class="btn g" href="contact.html">Request an Estimate</a><button class="menu" type="button" aria-controls="nav" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('nav').classList.toggle('open'))">MENU</button></div></div></header>
+<div class="ph" style="background-image:url('img/ww-01-l.jpg')"><div class="w"><h1>Services</h1><p>New homes, renovations and everything in between.</p></div></div><section><div class="w"><span class="tag">Build and remodel</span><h2 class="h2">Our Services</h2><div class="cards"><div class="c"><b>Custom homes</b><p>New homes built with skilled tradesmen and well respected architects.</p></div><div class="c"><b>Home remodeling</b><p>Full renovations, from one room to the whole house.</p></div><div class="c"><b>Kitchens</b><p>Kitchen remodels, with a full gallery of finished ones.</p></div><div class="c"><b>Barns, cottages and pool houses</b><p>The Acoustic Barn, the Newtown Cottage and the Redding pool house are a few of ours.</p></div><div class="c"><b>Green building</b><p>Jim is a Certified Green Professional and a LEED AP.</p></div><div class="c"><b>Design/build</b><p>We work closely with architects, from planning to finish.</p></div></div></div></section><section class="tint"><div class="w"><h2 class="h2">How It Works</h2><div class="steps"><div class="step" style="color:var(--d)"><b>Call or send the form</b><p style="color:var(--t)">Tell us what you want to build or change, and what town you are in.</p></div><div class="step" style="color:var(--d)"><b>Talk it through with Jim</b><p style="color:var(--t)">We offer ideas and information on new products.</p></div><div class="step" style="color:var(--d)"><b>We build it</b><p style="color:var(--t)">We stay in touch before, during and after the project.</p></div></div></div></section><div class="cta"><div class="w"><b>Request an Estimate</b><div class="hbtns"><a class="btn w2" style="display:inline-block" href="contact.html">Send the form</a><a class="btn o" href="tel:+12039486121">Call 203-948-6121</a></div></div></div>
+<footer><div class="w"><div><b>Blansfield Builders</b><br>2 High Fields Drive, Danbury, CT 06811 &middot; 203-948-6121<br>New Home Construction #498 &bull; Home Improvement #530908 &bull; Major Contractor #902176<br><span style="font-size:12px">Unofficial redesign concept. Not the live website.</span></div><a class="btn g" href="contact.html">Request an Estimate</a></div></footer>
+<a class="bar" href="tel:+12039486121">Call 203-948-6121</a>
+</body></html>
