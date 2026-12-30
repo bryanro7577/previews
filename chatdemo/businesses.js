@@ -9,5 +9,7 @@ window.BIZ = {
   fairfieldpro:{name:"Fairfield Pro Painting",trade:"painting",services:["Interior painting","Exterior painting","Cabinet painting","Deck staining"],color:"#1d5c63"},
   brookfieldplumbing:{name:"Brookfield Plumbing",trade:"plumbing",services:["Boiler or heating","Sinks and drains","Kitchen or bath","General repair"],color:"#1f5fa8"},
   gconstruction:{name:"G Construction",trade:"remodeling",services:["Kitchen or bathroom","Basement finishing","Deck","Handyman work"],color:"#8a4b14"},
-  tmaseptic:{name:"T.M. Adams Septic",trade:"septic",services:["Septic pumping","Septic repair","New septic system"],color:"#33593a"}
+  tmaseptic:{name:"T.M. Adams Septic",trade:"septic",services:["Septic pumping","Septic repair","New septic system"],color:"#33593a"},
+  americanpavement:{name:"American Pavement Specialists",trade:"paving",services:["Paving","Milling","Reclamation","Fine grading"],color:"#a84300"},
+  roweconstruction:{name:"Rowe Construction",trade:"remodeling",services:["Home additions","Kitchen remodeling","Outdoor living","Property management"],color:"#1f3440"}
 };
