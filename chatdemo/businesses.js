@@ -11,5 +11,7 @@ window.BIZ = {
   gconstruction:{name:"G Construction",trade:"remodeling",services:["Kitchen or bathroom","Basement finishing","Deck","Handyman work"],color:"#8a4b14"},
   tmaseptic:{name:"T.M. Adams Septic",trade:"septic",services:["Septic pumping","Septic repair","New septic system"],color:"#33593a"},
   americanpavement:{name:"American Pavement Specialists",trade:"paving",services:["Paving","Milling","Reclamation","Fine grading"],color:"#a84300"},
-  roweconstruction:{name:"Rowe Construction",trade:"remodeling",services:["Home additions","Kitchen remodeling","Outdoor living","Property management"],color:"#1f3440"}
+  roweconstruction:{name:"Rowe Construction",trade:"remodeling",services:["Home additions","Kitchen remodeling","Outdoor living","Property management"],color:"#1f3440"},
+  southburyland:{name:"Southbury Land Services",trade:"excavation and septic",services:["Excavation","Septic pumping","Septic inspection","French drains"],color:"#8f1d12"},
+  actionconstruction:{name:"Action Construction",trade:"construction",services:["Remodeling","Commercial construction","Plumbing","Heating"],color:"#1f4a86"}
 };
