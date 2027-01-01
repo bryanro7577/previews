@@ -13,5 +13,7 @@ window.BIZ = {
   americanpavement:{name:"American Pavement Specialists",trade:"paving",services:["Paving","Milling","Reclamation","Fine grading"],color:"#a84300"},
   roweconstruction:{name:"Rowe Construction",trade:"remodeling",services:["Home additions","Kitchen remodeling","Outdoor living","Property management"],color:"#1f3440"},
   southburyland:{name:"Southbury Land Services",trade:"excavation and septic",services:["Excavation","Septic pumping","Septic inspection","French drains"],color:"#8f1d12"},
-  actionconstruction:{name:"Action Construction",trade:"construction",services:["Remodeling","Commercial construction","Plumbing","Heating"],color:"#1f4a86"}
+  actionconstruction:{name:"Action Construction",trade:"construction",services:["Remodeling","Commercial construction","Plumbing","Heating"],color:"#1f4a86"},
+  newmilfordseptic:{name:"New Milford Septic",trade:"septic",services:["Septic tank cleaning","Septic inspection","Septic repair","New septic system"],color:"#14532d"},
+  berkshirerefrig:{name:"Berkshire Refrigeration Service",trade:"HVAC and refrigeration",services:["AC repair or install","Ductless AC","Walk-in cooler or freezer","HVAC maintenance"],color:"#b31212"}
 };
